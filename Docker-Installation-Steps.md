@@ -12,6 +12,6 @@ Follow below steps for installing Docker-CE (Community Edition) on CentOS 7 OS.
 
 > docker --version
 
-**> sudo docker run hello-world**
+> sudo docker run hello-world
 
 The last command, if run successfully will confirm that Docker is correctly installed on your system or not.
