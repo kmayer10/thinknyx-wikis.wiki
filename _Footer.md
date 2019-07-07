@@ -1,1 +1,1 @@
-ec2-18-216-14-179.us-east-2.compute.amazonaws.com
+                                           Copyright  © Thinknyx Technologies LLP
