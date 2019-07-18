@@ -5,3 +5,9 @@
 > sudo yum install -y ansible
 
 > ansible --version
+
+------------------------------------------------------------------------------------------------
+
+use `ssh-keygen` to generate the key-pair to configure password less communication
+
+
