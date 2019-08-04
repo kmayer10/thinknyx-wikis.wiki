@@ -1,1 +1,1 @@
-Welcome to the synechron-chennai-batch1 wiki!
+This is Thinknyx wiki for managing documents to be used for sessions.
