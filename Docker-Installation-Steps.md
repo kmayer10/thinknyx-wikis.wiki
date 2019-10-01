@@ -6,7 +6,7 @@ Follow below steps for installing Docker-CE (Community Edition) on CentOS 7 OS.
 
 > sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 
-> sudo yum install docker-ce docker-ce-cli containerd.io
+> sudo yum install -y docker-ce docker-ce-cli containerd.io
 
 > sudo systemctl start docker
 
